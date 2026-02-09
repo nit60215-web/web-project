@@ -1,0 +1,18 @@
+export const priceList = [
+  { name: '砌石护坡', unit: '㎡', value: 0},
+  { name: '填充侵蚀沟', unit: '㎡', value: 0},
+  { name: '修建沙柳网格', unit: '㎡', value: 0},
+  { name: '挖设鱼鳞坑', unit: '㎡', value: 0},
+  { name: '挖设竹节沟', unit: '㎡', value: 0},
+  { name: '布设植生袋', unit: '㎡', value: 0},
+  { name: '浇水', unit: '㎡', value: 0},
+  { name: '施加有机肥', unit: 'kg', value: 0},
+  { name: '施加氮肥', unit: 'kg', value: 0},
+  { name: '施加磷肥', unit: 'kg', value: 0},
+  { name: '草地松耙', unit: 'kg', value: 0},
+  { name: '林地松耙', unit: '㎡', value: 0},
+  { name: '种植苜蓿', unit: '㎡', value: 0},
+  { name: '苜蓿', unit: 'kg', value: 0},
+  { name: '种植无芒麦草', unit: 'kg', value: 0},
+  { name: '种植油松', unit: '株', value: 0},
+]

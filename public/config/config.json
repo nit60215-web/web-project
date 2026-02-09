@@ -1,0 +1,232 @@
+﻿{
+  "map3d": {
+    "scene": {
+      "center": {
+        "lat": 39.655825,
+        "lng": 111.20994,
+        "alt": 13503.6,
+        "heading": 21.1,
+        "pitch": -47.5
+      },
+      "clock": {
+        "currentTime": "2021-07-01 10:45:00"
+      },
+      "scene3DOnly": false,
+      "shadows": false,
+      "removeDblClick": true,
+      "sceneMode": 3,
+      "showSun": true,
+      "showMoon": true,
+      "showSkyBox": true,
+      "showSkyAtmosphere": true,
+      "fog": true,
+      "fxaa": true,
+      "requestRenderMode": true,
+      "globe": {
+        "depthTestAgainstTerrain": false,
+        "baseColor": "#546a53",
+        "showGroundAtmosphere": true,
+        "enableLighting": false
+      },
+      "cameraController": {
+        "zoomFactor": 3.0,
+        "minimumZoomDistance": 1,
+        "maximumZoomDistance": 50000000,
+        "enableRotate": true,
+        "enableTranslate": true,
+        "enableTilt": true,
+        "enableZoom": true,
+        "enableCollisionDetection": true,
+        "minimumCollisionTerrainHeight": 15000
+      }
+    },
+    "control": {
+      "homeButton": false,
+      "baseLayerPicker": false,
+      "sceneModePicker": false,
+      "vrButton": false,
+      "fullscreenButton": false,
+      "navigationHelpButton": false,
+      "animation": false,
+      "timeline": false,
+      "clockAnimate": false,
+      "infoBox": false,
+      "geocoder": false,
+      "selectionIndicator": false,
+
+      "contextmenu": { "hasDefault": true },
+      "mouseDownView": false,
+      "zoom": false,
+      "compass": false
+    },
+    "templateValues": {
+      "dataServer": "//data.mars3d.cn",
+      "gltfServerUrl": "//data.mars3d.cn/gltf"
+    },
+    "terrain": {
+      "url": "//data.mars3d.cn/terrain",
+      "show": true
+    },
+    "basemaps": [
+      { "id": 10, "name": "地图底图", "type": "group" },
+      {
+        "id": 2021,
+        "pid": 10,
+        "name": "谷歌影像",
+        "icon": "/img/basemaps/google_img.png",
+        "type": "google",
+        "layer": "img_d"
+      },
+      {
+        "id": 2022,
+        "pid": 10,
+        "name": "天地图影像",
+        "icon": "img/basemaps/tdt_img.png",
+        "type": "group",
+        "layers": [
+          { "name": "底图", "type": "tdt", "layer": "img_d" },
+          { "name": "注记", "type": "tdt", "layer": "img_z" }
+        ],
+        "show": true
+      },
+      {
+        "pid": 10,
+        "name": "天地图电子",
+        "icon": "img/basemaps/tdt_vec.png",
+        "type": "group",
+        "layers": [
+          { "name": "底图", "type": "tdt", "layer": "vec_d" },
+          { "name": "注记", "type": "tdt", "layer": "vec_z" }
+        ]
+      },
+      {
+        "pid": 10,
+        "name": "高德影像",
+        "type": "group",
+        "icon": "img/basemaps/gaode_img.png",
+        "layers": [
+          { "name": "底图", "type": "gaode", "layer": "img_d" },
+          { "name": "注记", "type": "gaode", "layer": "img_z" }
+        ]
+      },
+      {
+        "pid": 10,
+        "name": "高德电子",
+        "type": "gaode",
+        "icon": "img/basemaps/gaode_vec.png",
+        "layer": "vec"
+      },
+      {
+        "pid": 10,
+        "name": "百度影像",
+        "type": "group",
+        "icon": "img/basemaps/bd-img.png",
+        "layers": [
+          { "name": "底图", "type": "baidu", "layer": "img_d" },
+          { "name": "注记", "type": "baidu", "layer": "img_z" }
+        ]
+      },
+      {
+        "pid": 10,
+        "name": "百度电子",
+        "icon": "img/basemaps/bd-vec.png",
+        "type": "baidu",
+        "layer": "vec"
+      },
+      {
+        "pid": 10,
+        "name": "腾讯影像",
+        "icon": "img/basemaps/tencent_img.png",
+        "type": "group",
+        "layers": [
+          { "name": "底图", "type": "tencent", "layer": "img_d" },
+          { "name": "注记", "type": "tencent", "layer": "img_z" }
+        ]
+      },
+      {
+        "pid": 10,
+        "name": "腾讯电子",
+        "icon": "img/basemaps/tencent_vec.png",
+        "type": "tencent",
+        "layer": "vec"
+      },
+      {
+        "pid": 10,
+        "name": "ArcGIS影像",
+        "icon": "img/basemaps/esriWorldImagery.png",
+        "type": "xyz",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+        "enablePickFeatures": false
+      },
+      {
+        "pid": 10,
+        "name": "微软影像",
+        "icon": "img/basemaps/bingAerial.png",
+        "type": "bing",
+        "layer": "Aerial"
+      }
+    ],
+    "layers": [
+      { "id": 50, "name": "辅助图层", "type": "group" },
+      { "pid": 50, "type": "graticule", "name": "经纬网" },
+      {
+        "pid": 50,
+        "name": "行政区划界线",
+        "type": "tdt",
+        "url": "https://t{s}.tianditu.gov.cn/DataServer?T=ibo_w&x={x}&y={y}&l={z}",
+        "maximumLevel": 10,
+        "mapSplit": false
+      },
+      {
+        "pid": 50,
+        "name": "高德实时路况",
+        "type": "gaode",
+        "layer": "time",
+        "minimumTerrainLevel": 4,
+        "minimumLevel": 4,
+        "proxy": "//server.mars3d.cn/proxy/",
+        "mapSplit": false
+      },
+      {
+        "pid": 50,
+        "name": "百度实时路况",
+        "type": "baidu",
+        "layer": "time",
+        "mapSplit": false
+      },
+
+      { "id": 60, "name": "地形", "type": "group" },
+      {
+        "pid": 60,
+        "type": "terrain",
+        "name": "Cesium地形",
+        "terrain": { "type": "ion" },
+        "radio": true
+      },
+      {
+        "pid": 60,
+        "type": "terrain",
+        "name": "Mars3D地形",
+        "terrain": { "type": "xyz", "url": "{dataServer}/terrain" },
+        "radio": true
+      },
+      {
+        "pid": 60,
+        "type": "terrain",
+        "name": "ArcGIS地形",
+        "terrain": {
+          "type": "arcgis",
+          "url": "https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer"
+        },
+        "radio": true
+      },
+      {
+        "pid": 60,
+        "type": "terrain",
+        "name": "无地形",
+        "terrain": { "type": "none" },
+        "radio": true
+      }
+    ]
+  }
+}

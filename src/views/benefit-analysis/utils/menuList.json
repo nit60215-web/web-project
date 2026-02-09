@@ -1,0 +1,107 @@
+{
+    "menu": [
+        {   "name":"大气层", 
+            "value": "03",
+            "dataList": [],
+            "children": [
+                {"childName": "滞尘量", "value": "0301", "dataList": [], "englishName": "DustRetention"},
+                {"childName": "甲烷含量", "value": "0302", "dataList": [], "englishName": "MethaneContent"},
+                {"childName": "气溶胶指数", "value": "0303", "dataList": [], "englishName": "AerosolIndex"},
+                {"childName": "二氧化氮指数", "value": "0304", "dataList": [], "englishName": "NO2Index"},
+                {"childName": "地上温度", "value": "0305", "dataList": [], "englishName": "GroundTemperature"},
+                {"childName": "降雨量", "value": "0306", "dataList": [], "englishName": "Rainfall"},
+                {"childName": "太阳辐射", "value": "0307", "dataList": [], "englishName": "SolarRadiation"}
+            ]
+        },
+        {   "name":"生物层",
+            "value": "01", 
+            "dataList": [],
+            "children": [
+                {"childName": "土壤调节植被指数", "value": "0101", "dataList": [] ,"englishName": "SAVI"},
+                {"childName": "归一化植被指数", "value": "0102", "dataList": [], "englishName": "NDVI"},
+                {"childName": "增强型植被指数", "value": "0103", "dataList": [], "englishName": "EVI"},
+                {"childName": "植物多样性", "value": "0104", "dataList": [], "englishName": "PlantDiversity"},
+                {"childName": "生物量", "value": "0105", "dataList": [], "englishName": "Biomass"},
+                {"childName": "叶绿素含量", "value": "0106", "dataList": [], "englishName": "ChlorophyllContent"},
+                {"childName": "叶黄素含量", "value": "0107", "dataList": [], "englishName": "XanthophyllContent"},
+                {"childName": "叶面积指数", "value": "0108", "dataList": [], "englishName": "LAI"},
+                {"childName": "乔灌草均质性指数", "value": "0109", "dataList": [], "englishName": "VegetationHomogeneity"},
+                {"childName": "短波红外植被指数", "value": "0110", "dataList": [], "englishName": "SWIR"},
+                {"childName": "植被覆盖度", "value": "0111", "dataList": [], "englishName": "FVC"},
+                {"childName": "水分胁迫指数", "value": "0112", "dataList": [], "englishName": "MSI"},
+                {"childName": "归一化差异水分指数", "value": "0113", "dataList": [], "englishName": "NDWI"},
+                {"childName": "绿度指数", "value": "0114", "dataList": [], "englishName": "GCI"},
+                {"childName": "郁闭度", "value": "0115", "dataList": [], "englishName": "CanopyDensity"},
+                {"childName": "冠层含水率", "value": "0116", "dataList": [], "englishName": "CanopyWaterContent"}
+            ]
+        },
+        {   "name":"水体层",
+            "value": "07",
+            "dataList": [],
+            "children": [
+                {"childName": "水体面积", "value": "0701", "dataList": [], "englishName": "WaterArea"},
+                {"childName": "悬浮物浓度", "value": "0702", "dataList": [], "englishName": "SuspendedMatter"},
+                {"childName": "藻类叶绿素浓度", "value": "0703", "dataList": [], "englishName": "AlgalChlorophyll"},
+                {"childName": "水体透明度", "value": "0704", "dataList": [], "englishName": "WaterTransparency"},
+                {"childName": "水体温度", "value": "0705", "dataList": [], "englishName": "WaterTemperature"},
+                {"childName": "归一化差异水体指数", "value": "0706", "dataList": [], "englishName": "NDWI"},
+                {"childName": "溶解性有机物", "value": "0707", "dataList": [], "englishName": "DOM"}
+            ]
+        },
+        {   "name":"土壤层",
+            "value": "02", 
+            "dataList": [],
+            "children": [
+                {"childName": "粗糙度", "value": "0201", "dataList": [], "englishName": "Roughness"},
+                {"childName": "地表温度", "value": "0202", "dataList": [], "englishName": "SurfaceTemperature"},
+                {"childName": "裸土指数", "value": "0203", "dataList": [], "englishName": "BareSoilIndex"},
+                {"childName": "土壤湿度", "value": "0204", "dataList": [], "englishName": "SoilMoisture"},
+                {"childName": "土壤PH值", "value": "0205", "dataList": [], "englishName": "SoilPH"},
+                {"childName": "土壤有机质含量", "value": "0206", "dataList": [], "englishName": "SoilOrganicMatter"}
+            ]
+        },
+        {   "name":"双碳层", 
+            "value": "06",
+            "dataList": [],
+            "children": [
+                {"childName": "净初级生产力", "value": "0601", "dataList": [], "englishName": "NPP"},
+                {"childName": "总初级生产力", "value": "0602", "dataList": [], "englishName": "GPP"},
+                {"childName": "净生态系统生产力", "value": "0603", "dataList": [], "englishName": "NEP"},
+                {"childName": "地上生物量碳储量", "value": "0604", "dataList": [], "englishName": "AbovegroundCarbon"},
+                {"childName": "土壤有机碳", "value": "0605", "dataList": [], "englishName": "SoilOrganicCarbon"},
+                {"childName": "植被碳吸收", "value": "0606", "dataList": [], "englishName": "VegetationCarbonUptake"},
+                {"childName": "碳利用效率", "value": "0607", "dataList": [], "englishName": "CarbonUseEfficiency"},
+                {"childName": "归一化差异碳指数", "value": "0608", "dataList": [], "englishName": "NDCI"},
+                {"childName": "土壤碳指数", "value": "0609", "dataList": [], "englishName": "SoilCarbonIndex"}
+            ]
+        },
+        {   "name":"水文地质层", 
+            "value": "04",
+            "dataList": [],
+            "children": [
+                {"childName": "大气水汽含量", "value": "0401", "dataList": [], "englishName": "AtmosphericWaterVapor"},
+                {"childName": "地形湿度指数", "value": "0402", "dataList": [], "englishName": "TWI"},
+                {"childName": "坡度", "value": "0403", "dataList": [], "englishName": "Slope"},
+                {"childName": "坡向", "value": "0404", "dataList": [], "englishName": "Aspect"},
+                {"childName": "土壤侵蚀量", "value": "0405", "dataList": [], "englishName": "SoilErosion"},
+                {"childName": "水力联系指数", "value": "0406", "dataList": [], "englishName": "HydraulicConnectionIndex"}
+            ]
+        },
+        {   "name":"其他层", 
+            "value": "05",
+            "dataList": [],
+            "children": [
+                {"childName": "岩土体类型", "value": "0501", "dataList": [], "englishName": "RockSoilType"},
+                {"childName": "剥采排复", "value": "0502", "dataList": [], "englishName": "MiningReclamation"},
+                {"childName": "边坡形态参数", "value": "0503", "dataList": [], "englishName": "SlopeMorphology"},
+                {"childName": "土地占用指数", "value": "0504", "dataList": [], "englishName": "LandOccupancyIndex"},
+                {"childName": "土地利用类型", "value": "0505", "dataList": [], "englishName": "LandUseType"},
+                {"childName": "归一化差异煤矿指数", "value": "0506", "dataList": [], "englishName": "NDMI"}
+            ]
+        }
+    ],
+    "menuRight": [
+        { "name":"生态参量反演" },
+        { "name":"数据自更新" }
+    ]
+}

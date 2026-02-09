@@ -1,0 +1,387 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 4401,
+      "properties": { "id": 4401, "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [111.25758667, 39.79837078]
+      },
+      "bbox": [111.25758667, 39.79837078, 111.25758667, 39.79837078]
+    },
+    {
+      "type": "Feature",
+      "id": 4770,
+      "properties": { "id": 4770, "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [111.32731021, 39.76978222]
+      },
+      "bbox": [111.32731021, 39.76978222, 111.32731021, 39.76978222]
+    },
+    {
+      "type": "Feature",
+      "id": 5492,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [111.33511046, 39.85339273]
+      },
+      "bbox": [111.33511046, 39.85339273, 111.33511046, 39.85339273]
+    },
+    {
+      "type": "Feature",
+      "id": 5867,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [111.38047287, 39.86499983]
+      },
+      "bbox": [111.38047287, 39.86499983, 111.38047287, 39.86499983]
+    },
+    {
+      "type": "Feature",
+      "id": 6365,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [111.34123072, 39.88839445]
+      },
+      "bbox": [111.34123072, 39.88839445, 111.34123072, 39.88839445]
+    },
+    {
+      "type": "Feature",
+      "id": 6912,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [111.39127355, 39.90027188]
+      },
+      "bbox": [111.39127355, 39.90027188, 111.39127355, 39.90027188]
+    },
+    {
+      "type": "Feature",
+      "id": 8358,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [111.34771045, 39.72323037]
+      },
+      "bbox": [111.34771045, 39.72323037, 111.34771045, 39.72323037]
+    },
+    {
+      "type": "Feature",
+      "id": 9913,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [111.29814743, 39.53655997]
+      },
+      "bbox": [111.29814743, 39.53655997, 111.29814743, 39.53655997]
+    },
+    {
+      "type": "Feature",
+      "id": 10905,
+      "properties": { "_draw_type": "point" },
+      "geometry": { "type": "Point", "coordinates": [111.31050811, 39.43692] },
+      "bbox": [111.31050811, 39.43692, 111.31050811, 39.43692]
+    },
+    {
+      "type": "Feature",
+      "id": 14948,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.64883514, 39.52989457]
+      },
+      "bbox": [110.64883514, 39.52989457, 110.64883514, 39.52989457]
+    },
+    {
+      "type": "Feature",
+      "id": 15496,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.64756433, 39.54527255]
+      },
+      "bbox": [110.64756433, 39.54527255, 110.64756433, 39.54527255]
+    },
+    {
+      "type": "Feature",
+      "id": 16071,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.67767016, 39.55996905]
+      },
+      "bbox": [110.67767016, 39.55996905, 110.67767016, 39.55996905]
+    },
+    {
+      "type": "Feature",
+      "id": 16673,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.60299223, 39.56125158]
+      },
+      "bbox": [110.60299223, 39.56125158, 110.60299223, 39.56125158]
+    },
+    {
+      "type": "Feature",
+      "id": 17306,
+      "properties": { "_draw_type": "point" },
+      "geometry": { "type": "Point", "coordinates": [110.58099941, 39.575418] },
+      "bbox": [110.58099941, 39.575418, 110.58099941, 39.575418]
+    },
+    {
+      "type": "Feature",
+      "id": 17956,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.56682633, 39.56306095]
+      },
+      "bbox": [110.56682633, 39.56306095, 110.56682633, 39.56306095]
+    },
+    {
+      "type": "Feature",
+      "id": 18631,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.5483523, 39.57059599]
+      },
+      "bbox": [110.5483523, 39.57059599, 110.5483523, 39.57059599]
+    },
+    {
+      "type": "Feature",
+      "id": 19337,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.58989429, 39.58859966]
+      },
+      "bbox": [110.58989429, 39.58859966, 110.58989429, 39.58859966]
+    },
+    {
+      "type": "Feature",
+      "id": 20080,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.58539796, 39.60607422]
+      },
+      "bbox": [110.58539796, 39.60607422, 110.58539796, 39.60607422]
+    },
+    {
+      "type": "Feature",
+      "id": 20832,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.55939735, 39.62595273]
+      },
+      "bbox": [110.55939735, 39.62595273, 110.55939735, 39.62595273]
+    },
+    {
+      "type": "Feature",
+      "id": 21693,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.56428478, 39.63393431]
+      },
+      "bbox": [110.56428478, 39.63393431, 110.56428478, 39.63393431]
+    },
+    {
+      "type": "Feature",
+      "id": 23469,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.43408707, 39.72520635]
+      },
+      "bbox": [110.43408707, 39.72520635, 110.43408707, 39.72520635]
+    },
+    {
+      "type": "Feature",
+      "id": 24904,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.52420912, 39.54480421]
+      },
+      "bbox": [110.52420912, 39.54480421, 110.52420912, 39.54480421]
+    },
+    {
+      "type": "Feature",
+      "id": 25852,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.55265326, 39.5118583]
+      },
+      "bbox": [110.55265326, 39.5118583, 110.55265326, 39.5118583]
+    },
+    {
+      "type": "Feature",
+      "id": 26845,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.53593846, 39.49308074]
+      },
+      "bbox": [110.53593846, 39.49308074, 110.53593846, 39.49308074]
+    },
+    {
+      "type": "Feature",
+      "id": 27745,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.51971259, 39.49391049]
+      },
+      "bbox": [110.51971259, 39.49391049, 110.51971259, 39.49391049]
+    },
+    {
+      "type": "Feature",
+      "id": 28856,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.52352491, 39.45301591]
+      },
+      "bbox": [110.52352491, 39.45301591, 110.52352491, 39.45301591]
+    },
+    {
+      "type": "Feature",
+      "id": 29806,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.55040508, 39.44282615]
+      },
+      "bbox": [110.55040508, 39.44282615, 110.55040508, 39.44282615]
+    },
+    {
+      "type": "Feature",
+      "id": 30783,
+      "properties": { "_draw_type": "point" },
+      "geometry": { "type": "Point", "coordinates": [110.59615, 39.43580571] },
+      "bbox": [110.59615, 39.43580571, 110.59615, 39.43580571]
+    },
+    {
+      "type": "Feature",
+      "id": 31821,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.49918627, 39.44380738]
+      },
+      "bbox": [110.49918627, 39.44380738, 110.49918627, 39.44380738]
+    },
+    {
+      "type": "Feature",
+      "id": 32846,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.47709568, 39.44493963]
+      },
+      "bbox": [110.47709568, 39.44493963, 110.47709568, 39.44493963]
+    },
+    {
+      "type": "Feature",
+      "id": 34092,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.48833647, 39.41043629]
+      },
+      "bbox": [110.48833647, 39.41043629, 110.48833647, 39.41043629]
+    },
+    {
+      "type": "Feature",
+      "id": 35169,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.55089382, 39.40008925]
+      },
+      "bbox": [110.55089382, 39.40008925, 110.55089382, 39.40008925]
+    },
+    {
+      "type": "Feature",
+      "id": 36635,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.59546599, 39.37425554]
+      },
+      "bbox": [110.59546599, 39.37425554, 110.59546599, 39.37425554]
+    },
+    {
+      "type": "Feature",
+      "id": 37822,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.60660899, 39.39102824]
+      },
+      "bbox": [110.60660899, 39.39102824, 110.60660899, 39.39102824]
+    },
+    {
+      "type": "Feature",
+      "id": 38974,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.63681254, 39.38853533]
+      },
+      "bbox": [110.63681254, 39.38853533, 110.63681254, 39.38853533]
+    },
+    {
+      "type": "Feature",
+      "id": 40151,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.67385822, 39.3833226]
+      },
+      "bbox": [110.67385822, 39.3833226, 110.67385822, 39.3833226]
+    },
+    {
+      "type": "Feature",
+      "id": 41403,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.59468413, 39.4098366]
+      },
+      "bbox": [110.59468413, 39.4098366, 110.59468413, 39.4098366]
+    },
+    {
+      "type": "Feature",
+      "id": 42738,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.43379442, 39.39209114]
+      },
+      "bbox": [110.43379442, 39.39209114, 110.43379442, 39.39209114]
+    },
+    {
+      "type": "Feature",
+      "id": 44454,
+      "properties": { "_draw_type": "point" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.48169024, 39.32158936]
+      },
+      "bbox": [110.48169024, 39.32158936, 110.48169024, 39.32158936]
+    }
+    
+  ]
+}

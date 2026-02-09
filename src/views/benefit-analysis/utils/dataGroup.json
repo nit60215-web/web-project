@@ -1,0 +1,282 @@
+{
+  "data": [
+    {
+      "label": "生物参量",
+      "options": [
+        {
+          "value": "土壤调节植被指数",
+          "label": "土壤调节植被指数"
+        },
+        {
+          "value": "归一化植被指数",
+          "label": "归一化植被指数"
+        },
+        {
+          "value": "增强型植被指数",
+          "label": "增强型植被指数"
+        },
+        {
+          "value": "植物多样性",
+          "label": "植物多样性",
+          "precision": "high"
+        },
+        {
+          "value": "生物量",
+          "label": "生物量",
+          "precision": "low"
+        },
+        {
+          "value": "叶绿素含量",
+          "label": "叶绿素含量",
+          "precision": "low"
+        },
+        {
+          "value": "叶黄素含量",
+          "label": "叶黄素含量",
+          "precision": "low"
+        },
+        {
+          "value": "叶面积指数",
+          "label": "叶面积指数",
+          "precision": "low"
+        },
+        {
+          "value": "乔灌草均质性指数",
+          "label": "乔灌草均质性指数",
+          "precision": "low"
+        },
+        {
+          "value": "短波红外植被指数",
+          "label": "短波红外植被指数",
+          "precision": "low"
+        },
+        {
+          "value": "植被覆盖度",
+          "label": "植被覆盖度"
+        },
+        {
+          "value": "水分胁迫指数",
+          "label": "水分胁迫指数",
+          "precision": "low"
+        },
+        {
+          "value": "绿度指数",
+          "label": "绿度指数"
+        },
+        {
+          "value": "郁闭度",
+          "label": "郁闭度"
+        },
+        {
+          "value": "冠层含水率",
+          "label": "冠层含水率",
+          "precision": "low"
+        },
+        {
+          "value": "遥感生态指数",
+          "label": "遥感生态指数",
+          "precision": "low"
+        },
+        {
+          "value": "0802",
+          "label": "半干旱草原荒漠化指数",
+          "precision": "low"
+        },
+        {
+          "value": "简单比值型红边指数",
+          "label": "简单比值型红边指数"
+        },
+        {
+          "value": "反演红边叶绿素指数",
+          "label": "反演红边叶绿素指数"
+        },
+        {
+          "value": "改进型叶绿素吸收比值实数",
+          "label": "改进型叶绿素吸收比值实数"
+        }
+      ]
+    },
+    {
+      "label": "土壤参量",
+      "options": [
+        {
+          "value": "粗糙度",
+          "label": "粗糙度",
+          "precision": "high"
+        },
+        {
+          "value": "地表温度",
+          "label": "地表温度",
+          "precision": "low"
+        },
+        {
+          "value": "裸土指数",
+          "label": "裸土指数",
+          "precision": "low"
+        },
+        {
+          "value": "土壤PH值",
+          "label": "土壤PH值",
+          "precision": "high"
+        },
+        {
+          "value": "土壤有机质含量",
+          "label": "土壤有机质",
+          "precision": "high"
+        },
+        {
+          "value": "土壤容重",
+          "label": "土壤容重"
+        },
+        {
+          "value": "砾石含量",
+          "label": "砾石含量"
+        },
+        {
+          "value": "有效土层厚度",
+          "label": "有效土层厚度"
+        },
+        {
+          "value": "全氮含量",
+          "label": "全氮含量",
+          "precision": "high"
+        },
+        {
+          "value": "有效磷含量",
+          "label": "有效磷含量",
+          "precision": "high"
+        },
+        {
+          "value": "有效钾含量",
+          "label": "有效钾含量"
+        }
+      ]
+    },
+    {
+      "label": "大气参量",
+      "options": [
+        {
+          "value": "滞尘量",
+          "label": "滞尘量",
+          "precision": "high"
+        },
+        {
+          "value": "甲烷含量",
+          "label": "甲烷含量"
+        },
+        {
+          "value": "气溶胶指数",
+          "label": "气溶胶指数"
+        },
+        {
+          "value": "二氧化氮指数",
+          "label": "二氧化氮指数"
+        }
+      ]
+    },
+    {
+      "label": "水文地质参量",
+      "options": [
+        {
+          "value": "侵蚀沟密度",
+          "label": "侵蚀沟密度"
+        },
+        {
+          "value": "水力联系指数",
+          "label": "水力联系指数"
+        }
+      ]
+    },
+    {
+      "label": "开采相关参数",
+      "options": [
+        {
+          "value": "岩土体类型",
+          "label": "岩土体类型"
+        },
+        {
+          "value": "剥采排复",
+          "label": "剥采排复",
+          "precision": "high"
+        },
+        {
+          "value": "边坡形态参数",
+          "label": "边坡形态参数"
+        },
+        {
+          "value": "土地占用指数",
+          "label": "土地占用指数"
+        },
+        {
+          "value": "土地利用类型",
+          "label": "土地利用类型"
+        }
+      ]
+    },
+    {
+      "label": "双碳指数",
+      "options": [
+        {
+          "value": "地上生物量碳储量",
+          "label": "地上生物量碳储量"
+        },
+        {
+          "value": "土壤有机碳",
+          "label": "土壤有机碳"
+        },
+        {
+          "value": "植被碳吸收",
+          "label": "植被碳吸收"
+        },
+        {
+          "value": "碳利用效率",
+          "label": "碳利用效率"
+        },
+        {
+          "value": "归一化差异碳指数",
+          "label": "归一化差异碳指数",
+          "precision": "low"
+        },
+        {
+          "value": "土壤碳指数",
+          "label": "土壤碳指数"
+        },
+        {
+          "value": "归一化差异煤矿指数",
+          "label": "归一化差异煤矿指数",
+          "precision": "low"
+        }
+      ]
+    },
+    {
+      "label": "水体参量",
+      "options": [
+        {
+          "value": "悬浮物浓度",
+          "label": "悬浮物浓度"
+        },
+        {
+          "value": "藻类叶绿素浓度",
+          "label": "藻类叶绿素浓度"
+        },
+        {
+          "value": "水体透明度",
+          "label": "水体透明度"
+        },
+        {
+          "value": "水体温度",
+          "label": "水体温度"
+        },
+        {
+          "value": "归一化差异水体指数",
+          "label": "归一化差异水体指数",
+          "precision": "low"
+        },
+        {
+          "value": "溶解性有机碳",
+          "label": "溶解性有机碳"
+        }
+      ]
+    }
+  ]
+}
